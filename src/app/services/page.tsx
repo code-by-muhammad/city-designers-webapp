@@ -5,6 +5,9 @@ import { MapPinned, Building, Zap, ClipboardList, Briefcase, CheckCircle2 } from
 import servicesData from "@/lib/data/services.json";
 import BackToTop from "@/components/common/BackToTop";
 
+// Note: Client components cannot export metadata directly.
+// Metadata is added via generateMetadata in a parent Server Component or layout
+
 const iconMap: Record<string, any> = {
   MapPinned,
   Building,
