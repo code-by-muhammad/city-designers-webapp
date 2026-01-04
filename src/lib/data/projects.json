@@ -1,0 +1,214 @@
+[
+  {
+    "id": "pak-avenue",
+    "title": "Town Planning of Pak Avenue Phase 1, Lahore",
+    "type": "Town Planning",
+    "services": [
+      "Topographic Survey",
+      "Town Planning",
+      "Layout Design on Site",
+      "Construction Supervision"
+    ],
+    "client": "Private",
+    "duration": "Jul 2018 – Continue",
+    "status": "Ongoing",
+    "location": "Lahore"
+  },
+  {
+    "id": "sunflower-farm",
+    "title": "Town Planning of Sun Flower Farm Housing Scheme, Lahore",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of more than 1200 kanal area for Farm Housing Scheme",
+      "Topographic Survey",
+      "Marketing Plans & Brochures",
+      "Preparation of Submission Drawings & Documents for submission of PPP and Approval in LDA",
+      "Architectural & Interior Designing of Farm Houses",
+      "Preparation of Bill of Quantities (BOQs)",
+      "Construction Supervision"
+    ],
+    "client": "Sabir Estate & Developers",
+    "duration": "May 2017 – Jul 2017",
+    "status": "Completed",
+    "location": "Lahore",
+    "images": [
+      "/images/projects/sunflower-farm-master-plan.png"
+    ],
+    "hasDetailPage": true
+  },
+  {
+    "id": "zahoor-garden",
+    "title": "Town Planning of Zahoor Garden Housing Scheme, Kasur",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of more than 100 Kanal Housing Scheme",
+      "Topographic Survey",
+      "Preparation of Submission Drawings for Approval in LDA"
+    ],
+    "client": "Property Solutions (Pvt) Ltd.",
+    "duration": "Jun 2016 – Nov 2016",
+    "status": "Completed",
+    "location": "Kasur",
+    "images": [
+      "/images/projects/zahoor-garden-layout.png"
+    ],
+    "hasDetailPage": true
+  },
+  {
+    "id": "new-murree-cottages",
+    "title": "Town Planning of New Murree Cottages Housing Scheme, Murree",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of Housing Scheme in Murree",
+      "Topographic Survey",
+      "Marketing Plans & Brochures",
+      "Preparation of Submission Drawings & Documents",
+      "Architectural & Interior Designing of Model Houses",
+      "Preparation of Bill of Quantities (BOQs)",
+      "Construction Supervision"
+    ],
+    "client": "Sabir Estate & Developers",
+    "duration": "Jun 2016 – Continue",
+    "status": "Ongoing",
+    "location": "Murree"
+  },
+  {
+    "id": "180-kanal-lahore",
+    "title": "Town Planning of 180 Kanal Housing Scheme in Lahore",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of 180 Kanal Housing Scheme",
+      "Preparation of Submission Drawings"
+    ],
+    "client": "Sabir Estate & Developers",
+    "duration": "Jun 2017 – Continue",
+    "status": "Ongoing",
+    "location": "Lahore"
+  },
+  {
+    "id": "450-kanal-kasur",
+    "title": "Town Planning of 450 Kanal Housing Scheme in Kasur",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of more than 450 Kanal housing scheme",
+      "Preparation of submission drawings for approval"
+    ],
+    "client": "Sabir Estate & Developers",
+    "duration": "Feb 2017 – Continue",
+    "status": "Ongoing",
+    "location": "Kasur"
+  },
+  {
+    "id": "public-transport-lahore",
+    "title": "Public Transportation Studies, Transport Modeling & Feasibility Studies for Integrated Bus Operation in Lahore",
+    "type": "Transport Studies",
+    "services": [
+      "2000 Household Socio Economic Surveys",
+      "Data Entry",
+      "Quality Assurance & Supervision"
+    ],
+    "client": "Sheher Saaz (Pvt.) Ltd.",
+    "duration": "Nov 2015 – Jan 2016",
+    "status": "Completed",
+    "location": "Lahore",
+    "hasDetailPage": true
+  },
+  {
+    "id": "chahal-homes",
+    "title": "Town Planning of Chahal Homes (Land Subdivision) in Lahore",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning",
+      "Feasibility & Cost Estimation",
+      "Preparation of Submission Drawings for Approval in L.D.A"
+    ],
+    "client": "Chahal Homes",
+    "duration": "Oct 2016 – Dec 2016",
+    "status": "Completed",
+    "location": "Lahore",
+    "images": [
+      "/images/projects/chahal-homes-layout.jpg"
+    ],
+    "hasDetailPage": true
+  },
+  {
+    "id": "architectural-designs",
+    "title": "Architectural Designs of 5 M, 10 M, 1 Kanal, 2 Kanal Houses and Commercial Plazas in Lahore, Rawalpindi & Islamabad",
+    "type": "Architectural Design",
+    "services": [
+      "Preparation of Architectural Design",
+      "Submission Drawings",
+      "Working Drawings",
+      "Cost Estimation",
+      "Supervision"
+    ],
+    "client": "Private (Multiple Parties)",
+    "duration": "May 2005 – Continue",
+    "status": "Ongoing",
+    "location": "Lahore, Rawalpindi & Islamabad",
+    "hasDetailPage": true
+  },
+  {
+    "id": "gulistan-e-muhammad",
+    "title": "Town Planning of Land Sub-Division Gulistan-e-Muhammad",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of Land Sub-Division",
+      "Preparation of Submission Drawings for LDA"
+    ],
+    "client": "Property Solutions (Pvt) Ltd.",
+    "duration": "May 2016 – Jun 2016",
+    "status": "Completed",
+    "location": "Lahore",
+    "images": [
+      "/images/projects/gulistan-layout.png"
+    ],
+    "hasDetailPage": true
+  },
+  {
+    "id": "gwadar-housing",
+    "title": "Town Planning of Housing Scheme in Gwadar",
+    "type": "Town Planning",
+    "services": [
+      "Town Planning of 1000 Kanal Area",
+      "Preparation of Submission Drawings for GDA"
+    ],
+    "client": "PRD (Pvt) Ltd.",
+    "duration": "Mar 2017 – Dec 2017",
+    "status": "Completed",
+    "location": "Gwadar"
+  },
+  {
+    "id": "housing-affordability-survey",
+    "title": "Housing Affordability Survey in Lahore",
+    "type": "Survey",
+    "services": [
+      "Household Socio Economic Surveys",
+      "Interviews",
+      "Data Entry",
+      "Report Writing"
+    ],
+    "client": "Dr. Obaidullah Nadeem (Professor in UET Lahore)",
+    "duration": "Jul 2015 – Sep 2015",
+    "status": "Completed",
+    "location": "Lahore"
+  },
+  {
+    "id": "smart-feeder-bus",
+    "title": "Feasibility of Smart Feeder Bus Service Linking BRT Azadi Interchange with General Bus Stand & Railway Station, Lahore",
+    "type": "Feasibility Study",
+    "services": [
+      "Traffic Count Surveys",
+      "Origin to Destination Surveys",
+      "Passenger Ridership Surveys",
+      "Passenger Demand Surveys",
+      "Public Opinion Surveys",
+      "Data Analysis",
+      "Report Writing"
+    ],
+    "client": "Private",
+    "duration": "Jul 2015 – Oct 2014",
+    "status": "Completed",
+    "location": "Lahore"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "name": "Town Planning",
+    "icon": "MapPinned",
+    "gradient": "from-blue-500 to-cyan-500",
+    "description": [
+      "Land Use Planning / Spatial Planning",
+      "Master Planning & Urban Design",
+      "Transport Planning & GIS",
+      "Submission Documents & PPP Approval"
+    ],
+    "href": "/services#town-planning"
+  },
+  {
+    "id": 2,
+    "name": "Architecture & Design",
+    "icon": "Building",
+    "gradient": "from-purple-500 to-pink-500",
+    "description": [
+      "Architectural Design",
+      "Interior & Ceiling Design",
+      "Landscape Design",
+      "3D Animation & Visualization",
+      "Working & Submission Drawings"
+    ],
+    "href": "/services#architecture"
+  },
+  {
+    "id": 3,
+    "name": "Engineering",
+    "icon": "Zap",
+    "gradient": "from-amber-500 to-orange-500",
+    "description": [
+      "Electrical Design (Internal & External)",
+      "Structural Design",
+      "Water Supply & Sewerage Systems",
+      "Road Design & Infrastructure",
+      "BOQs & Project Supervision"
+    ],
+    "href": "/services#engineering"
+  },
+  {
+    "id": 4,
+    "name": "Surveys & Studies",
+    "icon": "ClipboardList",
+    "gradient": "from-green-500 to-emerald-500",
+    "description": [
+      "Socio Economic & Transportation Surveys",
+      "Feasibility & Research Studies",
+      "Topographic & Geological Surveys",
+      "Environmental & Health Surveys"
+    ],
+    "href": "/services#surveys"
+  },
+  {
+    "id": 5,
+    "name": "Project Management",
+    "icon": "Briefcase",
+    "gradient": "from-rose-500 to-red-500",
+    "description": [
+      "Tender Process Management",
+      "Budget & Cost Management",
+      "Quality & Delivery Management",
+      "Procurement & Value Strategy",
+      "Strategic Development Advice"
+    ],
+    "href": "/services#project-management"
+  }
+]

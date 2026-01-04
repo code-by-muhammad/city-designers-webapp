@@ -1,0 +1,94 @@
+{
+  "name": "City Designers (Pvt) Ltd",
+  "established": 2005,
+  "registeredWith": "SECP (Securities and Exchange Commission of Pakistan)",
+  "type": "Private Limited Company",
+  "location": "Lahore, Pakistan",
+  "previousLocation": "Rawalpindi",
+  "description": "City Designers (Pvt) Ltd. was established in 2005. It is now registered in SECP as a Private Limited Company. The company is based in Lahore. We started our professional services from Rawalpindi but now we have shifted our office in Lahore. Our professional team consists of competent and experienced Planners, Engineers, Architects & Project Managers. Our core services include Town Planning, Architectural Designing, Interior Designing, 3D Designing & Animation, Structural Designing, Infrastructure Designing, Urban Design, Quantity Surveying, Project Management, Construction Supervision, Tender & Contract Documentation & Topographical Survey.",
+  "about": "City Designers (Pvt) Ltd is a leading urban planning and architectural firm based in Lahore, Pakistan. Since 2005, we have been providing comprehensive planning, design, and project management services across Pakistan. Our team of experienced professionals specializes in creating innovative solutions for urban development, housing schemes, and architectural projects.",
+  "tagline": "Planning is not a matter of chance, But rather Planning is matter of choice",
+  "stats": [
+    {
+      "id": "experience",
+      "name": "Years of Excellence",
+      "value": "21+",
+      "icon": "Building2",
+      "color": "from-blue-500 to-cyan-500"
+    },
+    {
+      "id": "projects",
+      "name": "Projects Completed",
+      "value": "50+",
+      "icon": "Award",
+      "color": "from-amber-500 to-orange-500"
+    },
+    {
+      "id": "team",
+      "name": "Expert Professionals",
+      "value": "9",
+      "icon": "Users",
+      "color": "from-green-500 to-emerald-500"
+    },
+    {
+      "id": "locations",
+      "name": "Cities Served",
+      "value": "15+",
+      "icon": "MapPin",
+      "color": "from-purple-500 to-pink-500"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "id": "expertise",
+      "title": "Expert Team",
+      "description": "Our team consists of highly qualified town planners, architects, engineers, and project managers with decades of combined experience in urban development and planning.",
+      "icon": "Users",
+      "gradient": "from-blue-500 to-cyan-500"
+    },
+    {
+      "id": "comprehensive",
+      "title": "Comprehensive Services",
+      "description": "From initial planning and design to construction supervision and project management, we provide end-to-end solutions for all your urban planning and architectural needs.",
+      "icon": "Layers",
+      "gradient": "from-purple-500 to-pink-500"
+    },
+    {
+      "id": "innovation",
+      "title": "Innovative Solutions",
+      "description": "We utilize cutting-edge technology including GIS, 3D design, and modern planning methodologies to deliver innovative and sustainable urban solutions.",
+      "icon": "Lightbulb",
+      "gradient": "from-amber-500 to-orange-500"
+    },
+    {
+      "id": "compliance",
+      "title": "Regulatory Compliance",
+      "description": "SECP registered company with professional memberships in PCATP, IPP, IAP, and PEC. We ensure all projects meet regulatory standards and obtain necessary approvals.",
+      "icon": "Shield",
+      "gradient": "from-green-500 to-emerald-500"
+    },
+    {
+      "id": "track-record",
+      "title": "Proven Track Record",
+      "description": "Successfully completed projects across Pakistan including Lahore, Rawalpindi, Islamabad, Kasur, Murree, and Gwadar with satisfied clients in both public and private sectors.",
+      "icon": "TrendingUp",
+      "gradient": "from-rose-500 to-red-500"
+    },
+    {
+      "id": "client-focused",
+      "title": "Client-Centric Approach",
+      "description": "We prioritize client satisfaction through transparent communication, timely delivery, and quality execution. Our planning is not a matter of chance, but rather a matter of choice.",
+      "icon": "Heart",
+      "gradient": "from-indigo-500 to-blue-500"
+    }
+  ],
+  "contact": {
+    "address": "H-361/6, A Block, Shalimar Housing Scheme, Daroghawala, Lahore",
+    "phone": [
+      "0332-1753009",
+      "0322-4017389"
+    ],
+    "email": "info.citydesigners@gmail.com",
+    "facebook": "https://www.facebook.com/Architectue/?ref=br_rs"
+  }
+}

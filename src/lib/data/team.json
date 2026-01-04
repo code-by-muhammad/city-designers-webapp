@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Affaq Amir",
+    "position": "C.E.O / Town Planner",
+    "photo": "/images/team/affaq-amir.png",
+    "description": "Mr. Affaq Amir did his Bachelors in City & Regional Planning from U.E.T Lahore. He has several years of experience of working in private sector organizations, consultancies and developers as a Town Planner/Urban Planner. He is the register member of PCATP & IPP.",
+    "qualifications": [
+      "M.Sc. City & Regional Planning from UET Lahore (Cont.)",
+      "B.Sc. City & Regional Planning from UET Lahore",
+      "Diploma of Geographic Information System (GIS) from University of the Punjab, Lahore",
+      "Courses of SMART Cities, Sustainable Urban Land Use Planning, Integrated Urban Transport Planning, Project Management & Construction Project Management"
+    ],
+    "specialities": "Town Planning, Land Use Planning/Spatial Planning, Master Planning, Transport Planning, Technical Report Writing/ Project Proposal Writing, Project Management & G.I.S"
+  },
+  {
+    "name": "Tariq Butt",
+    "position": "Chairman / Senior Town Planner",
+    "photo": "/images/team/tariq-butt.png",
+    "description": "Mr. Tariq Butt did his Bachelors & Masters in City & Regional Planning from U.E.T Lahore. He has more than 40 years of experience of working in both public & private sector organizations, consultancies and developers as a Town Planning Expert, Spatial Planner & Project Manager. He has worked in projects of Master Planning/Structure Planning, Urban Design, Urban Regeneration & Conservation & Layout Designing and Execution of Housing Schemes in many cities of Pakistan. He is the register member of PCATP.",
+    "qualifications": [
+      "M.Sc. City & Regional Planning from UET Lahore",
+      "B.Sc. City & Regional Planning from UET Lahore"
+    ],
+    "specialities": "Town Planning, Land Use Planning/Spatial Planning, Master Planning/Structure Planning, Transport Planning, Urban Design, Affordable Housing, Public Policy & Organization Development etc."
+  },
+  {
+    "name": "Qasim Ashraf",
+    "position": "Director Design",
+    "photo": "/images/team/qasim-ashraf.jpg",
+    "description": "Mr. Qasim Ashraf did his Bachelors in City & Regional Planning from U.E.T Lahore & Masters in Architecture from U.M.T Lahore. He has several years of experience of working in private sector organizations & consultancies. as a Town Planner/Urban Planner. He is the register member of PCATP & IPP.",
+    "qualifications": [
+      "Masters in Architecture from U.M.T Lahore",
+      "B.Sc. City & Regional Planning from UET Lahore",
+      "Diploma of Geographic Information System (GIS) from University of the Punjab, Lahore",
+      "Courses of Project Management & Construction Project Management"
+    ],
+    "specialities": "Architectural Design, Urban Design, Landscape Design, High Performance Building, Sustainable Design, Project Planning, Supervision & Management"
+  },
+  {
+    "name": "Tariq Muhammad",
+    "position": "Electrical Engineer",
+    "photo": "/images/team/tariq-muhammad.jpg",
+    "description": "Mr. Tariq Muhammad did his Bachelors in Electrical Engineering from U.E.T Peshawar. He has several years of experience of working in Multi National Companies in Pakistan & Middle East as an Electrical & Design Engineer. He is the register member of Pakistan Engineering Council (P.E.C).",
+    "qualifications": [
+      "B.Sc. Electrical Engineering from U.E.T Peshawar"
+    ],
+    "specialities": "Internal & External Electrical Design, Cost Estimation & BOQs, Tender Documentation, Technical Report Writing/Proposal Writing"
+  },
+  {
+    "name": "Adnan Islam",
+    "position": "Architect & 3D Visualizer",
+    "photo": "/images/team/adnan-islam.jpg",
+    "description": "Mr. Adnan Islam did Bachelors in Architecture from University of Punjab, Lahore and Diploma in 3D Max from N.C.A Lahore. He has several years of experience of working as an Architect in private sector consultancies. He is the register member of PCATP & IAP.",
+    "qualifications": [
+      "Bachelors in Architecture from University of Punjab, Lahore",
+      "Diploma in 3D Max from National College of Arts, Lahore",
+      "Diploma in Graphic Designing from Peak Solution College, Lahore"
+    ],
+    "specialities": "Architectural Design, Interior Design, 3D Design & Visualization, Graphic Designing, Photoshop, Urban Design, Landscape Design"
+  },
+  {
+    "name": "Ammad Baig",
+    "position": "Construction Project Manager",
+    "photo": "/images/team/ammad-baig.jpg",
+    "description": "Mr. Ammad Baig has several years of experience in construction field as a Construction Project Manager. He has efficiently completed construction of several houses and commercial plazas in various housing societies of Lahore.",
+    "qualifications": [
+      "B.Sc. City & Regional Planning from UET Lahore",
+      "Diploma in Project Management from PMI, Lahore",
+      "Diploma in GIS from University of the Punjab, Lahore"
+    ],
+    "specialities": "Construction Supervision of Houses & Commercial Plazas, Town Planning, Land Use Planning/Spatial Planning, Transport Planning & G.I.S"
+  },
+  {
+    "name": "Ayesha Farooq",
+    "position": "Architect",
+    "photo": "/images/team/ayesha-farooq.jpg",
+    "description": "Ms. Ayesha did her bachelors in Architecture & Design from University of Engineering & Technology, Lahore. Her main specialties are Architectural Designing, Landscape Designing & Interior Designing. She has membership of Pakistan Council of Architects & Town Planners and Institute of Architects Pakistan.",
+    "qualifications": [
+      "Bachelors in Architecture & Design from U.E.T Lahore",
+      "Professional Diploma in Interior Design from University of the Punjab"
+    ],
+    "specialities": "Architectural Design, Interior Design, 3D Design & Visualization, Graphic Designing, Photoshop, Urban Design, Landscape Design"
+  },
+  {
+    "name": "Junaid Khan",
+    "position": "Architect",
+    "photo": "/images/team/junaid-khan.jpg",
+    "description": "Mr. Junaid did his bachelors in Architecture & Design from University of Engineering & Technology, Peshawar. His main specialties are Architectural Designing, Landscape Designing & Interior Designing. He has membership of Pakistan Council of Architects & Town Planners and Institute of Architects Pakistan.",
+    "qualifications": [
+      "Bachelors in Architecture from U.E.T Peshawar",
+      "Diploma in 3D Max from National College of Arts, Lahore"
+    ],
+    "specialities": "Architectural Design, Interior Design, 3D Design & Visualization, Graphic Designing, Photoshop, Urban Design, Landscape Design"
+  },
+  {
+    "name": "Sabar Mall",
+    "position": "Senior Associate Architect",
+    "photo": "/images/team/sabar-mall.jpg",
+    "description": "Mr. Sabar Mall has more than 15 years of experience of working in public & private sector organizations in Pakistan and Middle East as a Senior Draftsman and AutoCAD Expert. His main specialties are Architectural Drawings, Electrical Drawings, Civil Drawings, Submission and Working Drawings & Site Inspection.",
+    "qualifications": [
+      "D.A.E Civil from P.B.T.E Lahore",
+      "Diploma of AutoCAD 2D from Christian Technical Training Center, Gujranwala"
+    ],
+    "specialities": "Architectural Design, Submission Design, Structure Design, Electrical (Internal/External) Design, Interior Design, 3D Design & Visualization, Landscape Design"
+  }
+]
